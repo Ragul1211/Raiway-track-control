@@ -1,0 +1,8 @@
+  NAME                       ROLL             DEP
+
+RAGULPANDI.P             -711725UAM222        AIML-B
+KEERTHIKA.M              -711725UAD152        AIDS-A
+DESHAWN.P                -711725UAM119        AIML-A
+SRINITHI.R               -711725UEC243        ECE-B
+SARONPREJITH.A           -711725URA152        R&A
+POOJASRI.R               -711725UCB139        CSBS

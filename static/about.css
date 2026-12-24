@@ -32,13 +32,32 @@ header{
   top:0;
   width:100%;
   padding:15px 8%;
-  background:rgba(0,0,0,0.55);
+  background:rgba(3, 3, 3, 0.55);
   display:flex;
-  justify-content:center;
+  justify-content:space-between;
   align-items:center;
   backdrop-filter:blur(10px);
   z-index:1000;
 }
+/* ===== HOME BUTTON STYLE ===== */
+nav a{
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 25px;
+  background: rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(248, 248, 248, 0.4);
+  transition: all 0.3s ease;
+}
+
+nav a:hover{
+  background: #00ffc8;
+  color: #000;
+  box-shadow: 0 0 18px rgba(0,255,200,0.6);
+}
+
 
 .logo{
   font-size:28px;
