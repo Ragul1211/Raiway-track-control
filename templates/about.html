@@ -6,7 +6,7 @@
 <title>RailSafe | About</title>
 
 <!-- Link to external CSS -->
-<link rel="stylesheet" href="../static/about.css">
+<link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
 </head>
 
 <body>
@@ -15,7 +15,7 @@
   <div class="logo">🚄 RailSafe</div>
 
   <nav>
-    <a href="index.html">Home</a>
+    <a href="i	{{ url_for('home') }}">Home</a>
   
   </nav>
 </header>

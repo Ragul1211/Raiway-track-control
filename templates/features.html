@@ -13,8 +13,8 @@
 <header>
   <div class="logo">🚄 RailSafe</div>
   <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
+    <a href="	{{ url_for('home') }}">Home</a>
+    <a href="	{{ url_for('about') }}">About</a>
   </nav>
 </header>
 
@@ -24,12 +24,12 @@
 
   <section class="features-grid">
 
-    <a href="app.py" class="feature-card">
+  <a href="{{ url_for('monitor') }}" class="feature-card">
       <h3>🚨 Real-time Accident Detection</h3>
       <p>Instant accident detection using AI, sensors, and CCTV surveillance.</p>
     </a>
 
-    <a href="map.html" class="feature-card">
+    <a href="	{{ url_for('map_page') }}" class="feature-card">
       <h3>📍 Live Train Tracking</h3>
       <p>Accurate GPS-based tracking for continuous train monitoring.</p>
     </a>

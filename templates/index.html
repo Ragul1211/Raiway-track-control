@@ -15,11 +15,11 @@
   <div class="logo">🚄 RailSafe</div>
 
   <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
+    <a href="	{{ url_for('home') }}">Home</a>
+ <a href="{{ url_for('about') }}">About</a>
   </nav>
 
-  <a href="sos.html">
+  <a href="	{{ url_for('sos') }}">
     <button class="sos-btn">SOS</button>
   </a>
 </header>
@@ -32,7 +32,7 @@
   </p>
 
   <div class="hero-buttons">
-    <a href="features.html">
+    <a href="{{ url_for('features') }}">
       <button class="start-btn">Explore Features</button>
     </a>
 
