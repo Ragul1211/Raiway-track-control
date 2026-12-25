@@ -6,3 +6,5 @@ DESHAWN.P                -711725UAM119        AIML-A
 SRINITHI.R               -711725UEC243        ECE-B
 SARONPREJITH.A           -711725URA152        R&A
 POOJASRI.R               -711725UCB139        CSBS
+.\venv\Scripts\Activate.ps1
+python app.py
